@@ -1,4 +1,4 @@
-﻿import atexit
+import atexit
 import json
 import random
 import re

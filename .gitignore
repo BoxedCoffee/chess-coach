@@ -1,0 +1,15 @@
+﻿# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Node / Vite
+web/node_modules/
+web/dist/
+*.log
+
+# Local secrets / OS
+.env
+.env.local
+.DS_Store
+Thumbs.db
